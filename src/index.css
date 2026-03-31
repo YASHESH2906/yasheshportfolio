@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Light Parchment Theme */
+  --bg-parchment: #fdf5e6;        /* Old Lace / light parchment */
+  --bg-parchment-dark: #e8dbbd;
+  --bg-parchment-darker: #d1c098;
+  --text-primary: #3b2f2f;        /* Deep brown ink for high contrast */
+  --text-secondary: #5c4d4d;      /* Lighter brown ink */
+  --accent-gold: #c59b27;         /* Darker classic gold for contrast */
+  --accent-gold-light: #e6c55d;
+  --accent-gold-dark: #8b6b15;
+  
+  --font-heading: 'Eagle Lake', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: var(--bg-parchment);
+  color: var(--text-primary);
+  /* Custom wand cursor (gold) */
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24' fill='none' stroke='%23c59b27' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72Z'/%3E%3Cpath d='m14 7 3 3'/%3E%3C/svg%3E") 2 2, auto;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-top: 0;
+}
+
+a, button {
+  /* Custom wand cursor on hover (darker ink brown to show interactivity) */
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24' fill='none' stroke='%233b2f2f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72Z'/%3E%3Cpath d='m14 7 3 3'/%3E%3C/svg%3E") 2 2, pointer;
+  color: var(--accent-gold-dark);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover, button:hover {
+  color: var(--text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-parchment-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-gold);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold-dark);
+}
+
+/* Custom Cursor Lumos Effect */
+.lumos-spark {
+  position: fixed;
+  pointer-events: none;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(255,255,255,0.9) 0%, rgba(255,245,180,0.6) 30%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  z-index: 99999;
+}
+
+.lumos-spark.active {
+  animation: lumosFlash 0.6s ease-out forwards;
+}
+
+@keyframes lumosFlash {
+  0% { transform: translate(-50%, -50%) scale(0.1); opacity: 1; }
+  50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.9; }
+  100% { transform: translate(-50%, -50%) scale(1.8); opacity: 0; }
+}

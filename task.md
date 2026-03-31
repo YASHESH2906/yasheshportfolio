@@ -1,0 +1,22 @@
+# Harry Potter Themed Portfolio Tasks
+
+- [/] **Setup Project**
+  - [/] Initialize Vite React project
+  - [ ] Install dependencies (`framer-motion`, `lucide-react`)
+- [ ] **Assets & Styling**
+  - [ ] Generate Harry Potter background images
+  - [ ] Set up global CSS (dark, parchment-and-gold colors)
+  - [ ] Add fonts (Eagle Lake / Lumos style)
+- [ ] **Core Features**
+  - [ ] Implement custom Wand cursor and "Lumos" spark click effect
+  - [ ] Implement Sorting Hat random skill highlight on page load
+- [ ] **Sections implementation**
+  - [ ] Parallax wrapper implementation
+  - [ ] Home (The Marauder's Map / Great Hall background)
+  - [ ] Projects (The Room of Requirement / Quidditch Pitch background)
+  - [ ] Journey (The Pensieve / Classrooms background)
+  - [ ] Tech Stack (Advanced Spellbook / Ministry of Magic background)
+  - [ ] Contact (Owl Post / Ministry of Magic background)
+- [ ] **Refinement**
+  - [ ] Animations and transitions
+  - [ ] Responsive design adjustments
